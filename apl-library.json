@@ -1,0 +1,20 @@
+{
+  "name": "pytest_mysql",
+  "package": "pytest-mysql",
+  "version": "1.0.0",
+  "title": "مكتبة pytest_mysql للغة APL",
+  "description": "مكتبة pytest_mysql للغة APL. كلمات عربية للغة APL تلف حزمة pytest_mysql.",
+  "entry": "pytest_mysql_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytest-mysql"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytest_mysql"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_mysql"
+}
